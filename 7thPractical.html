@@ -1,0 +1,30 @@
+<!-- Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Validated Registration Form</title>
+</head>
+<body>
+<h2>Secure Student Registration Form</h2>
+<form action="/validated-submit" method="POST">
+<!-- Text with length validation -->
+<label for="username">Username:</label><br>
+<input type="text" id="username" name="username" minlength="5" maxlength="15" required><br><br>
+
+<!-- Email validation -->
+<label for="email">Student Email Address:</label><br>
+<input type="email" id="email" name="email" required><br><br>
+
+<!-- Custom regex pattern for University ID Roll No (e.g. 10 digits) -->
+<label for="rollno">University ID (Roll No - 10 Digits):</label><br>
+<input type="text" id="rollno" name="rollno" pattern="[0-9]{10}" placeholder="e.g. 2310991234" required><br><br>
+
+<!-- Number with range bounds -->
+<label for="age">Current Age:</label><br>
+<input type="number" id="age" name="age" min="17" max="25" required><br><br>
+
+<button type="submit">Register Form</button>
+</form>
+</body>
+</html>
