@@ -1,0 +1,44 @@
+<!-- Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>A11y Compliant Portal</title>
+</head>
+<body>
+<!-- Skip Navigation Link for accessibility -->
+<a href="#main-content" style="position: absolute; left: -999px;">Skip to Main Content</a>
+
+<header>
+<nav aria-label="Main Navigation">
+<ul>
+<li><a href="#dashboard">Dashboard</a></li>
+<li><a href="#announcements">Announcements</a></li>
+</ul>
+</nav>
+</header>
+
+<main id="main-content">
+<h1>Accessible Student Portal</h1>
+
+<section aria-labelledby="form-title">
+<h2 id="form-title">Update Contact Profile</h2>
+
+<form action="/save" method="POST">
+<!-- Explicit labeling and connection with input ID -->
+<label for="stud-phone">Primary Mobile Number:</label>
+<input type="tel" id="stud-phone" name="phone" required aria-required="true"><br><br>
+
+<!-- Screen-reader accessible image alt description -->
+<img src="verification_code.png" alt="Mathematical verification CAPTCHA containing security sequence">
+<br>
+<label for="captcha">Enter Captcha:</label>
+<input type="text" id="captcha" name="captcha" required>
+<br><br>
+<button type="submit">Submit Changes</button>
+</form>
+</section>
+</main>
+</body>
+</html>
+
