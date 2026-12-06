@@ -1,0 +1,48 @@
+<!-- Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Selector Demonstration</title>
+<style>
+        /* Element Selector */
+        div {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 10px;
+        }
+
+        /* ID Selector */
+        #profile-card {
+            border: 2px solid #34495e;
+            border-radius: 8px;
+        }
+
+        /* Class Selector */
+        .academic-info {
+            background-color: #ecf0f1;
+        }
+
+        /* Attribute Selector */
+        img[alt="Student Photo"] {
+            border-radius: 50%;
+            border: 3px solid #e67e22;
+        }
+
+        /* Combined Selector (Descendant) */
+        .academic-info p strong {
+            color: #d35400;
+        }
+</style>
+</head>
+<body>
+<div id="profile-card">
+<img src="student.jpg" alt="Student Photo" width="150" height="150">
+<h2>Ridhima</h2>
+
+<div class="academic-info">
+<p>University: <strong>Chitkara University</strong></p>
+<p>Degree: <strong>B.E. CSE</strong></p>
+</div>
+</div>
+</body>
+</html>
