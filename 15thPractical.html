@@ -1,0 +1,68 @@
+<!-- A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive News Hub</title>
+<style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 2vw; /* Viewport based dynamic margin */
+        }
+
+        .news-header {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        /* Tablet Media Query (Break-point) */
+        @media (min-width: 600px) {
+            .grid-layout {
+                grid-template-columns: 1fr 1fr;
+            }
+            .news-header {
+                font-size: 3rem;
+            }
+        }
+
+        /* Desktop Media Query (Break-point) */
+        @media (min-width: 1024px) {
+            .grid-layout {
+                grid-template-columns: 2fr 1fr;
+            }
+            .news-header {
+                font-size: 3.5rem;
+            }
+        }
+
+        .article-card {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-left: 5px solid #c0392b;
+        }
+</style>
+</head>
+<body>
+<h1 class="news-header">The University Chronicle</h1>
+
+<div class="grid-layout">
+<div class="article-card">
+<h2>Chitkara Hosts Annual Hackathon</h2>
+<p>Over five hundred participants gathered to build open-source engineering software solutions for smart city challenges.</p>
+</div>
+<div class="article-card">
+<h2>Campus Green Initiative Launched</h2>
+<p>Aiming for near zero-waste goals by utilizing innovative local solar and compost operations.</p>
+</div>
+</div>
+</body>
+</html>
