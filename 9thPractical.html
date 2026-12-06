@@ -1,0 +1,78 @@
+<!-- Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Portal Homepage</title>
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f4f6f9;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        .main-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .btn-primary {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .feedback-message {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border: 1px solid #c3e6cb;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+</style>
+</head>
+<body>
+<header>
+<div><strong>CU PORTAL</strong></div>
+<nav>
+<a href="#dashboard">Dashboard</a>
+<a href="#courses">Courses</a>
+<a href="#contact">Contact Support</a>
+</nav>
+</header>
+
+<div class="main-container">
+<div class="feedback-message">
+<strong>Welcome back, Ridhima!</strong> Your registration document is successfully parsed and updated.
+</div>
+
+<section id="dashboard">
+<h2>Portal Actions</h2>
+<p>Access examination schedules, download reference materials, and check your syllabus structure.</p>
+<button class="btn-primary">View Grades</button>
+</section>
+</div>
+</body>
+</html>
