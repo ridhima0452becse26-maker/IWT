@@ -1,0 +1,34 @@
+<!-- Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Three Styling Approaches</title>
+
+<!-- External CSS Reference -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Internal CSS -->
+<style>
+        p {
+            color: #2c3e50; /* Hex color representation */
+            font-size: 1.1rem; /* Relative layout unit */
+            line-height: 1.6;
+            font-family: Arial, sans-serif;
+        }
+        .highlight-text {
+            color: rgb(231, 76, 60); /* RGB style color representation */
+            font-weight: bold;
+        }
+</style>
+</head>
+<body>
+<!-- Inline CSS styling -->
+<h1 style="color: navy; border-bottom: 2px solid lightgray; padding-bottom: 10px;">
+        Introduction to Cascading Style Sheets
+</h1>
+
+<p>This is standard content styled utilizing the <span class="highlight-text">Internal Style Sheet</span> rules found inside the head element block.</p>
+<p class="external-rule">This paragraph is styled exclusively via the Linked External Style sheet.</p>
+</body>
+</html>
