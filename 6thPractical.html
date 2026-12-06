@@ -1,0 +1,41 @@
+<!-- A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Portal</title>
+</head>
+<body>
+<h2>Online Registration Form</h2>
+<form action="/submit-registration" method="POST">
+<label>Full Name:</label><br>
+<input type="text" name="fullName"><br><br>
+
+<label>Account Password:</label><br>
+<input type="password" name="password"><br><br>
+
+<label>Gender Selection:</label><br>
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female<br><br>
+
+<label>Technical Domain Interests:</label><br>
+<input type="checkbox" name="interest" value="web"> Web Development
+<input type="checkbox" name="interest" value="app"> App Development
+<input type="checkbox" name="interest" value="ml"> Machine Learning<br><br>
+
+<label>Academic Year:</label><br>
+<select name="academicYear">
+<option value="1">1st Year</option>
+<option value="2">2nd Year</option>
+<option value="3">3rd Year</option>
+<option value="4">4th Year</option>
+</select><br><br>
+
+<label>Student Bio / Remarks:</label><br>
+<textarea name="remarks" rows="4" cols="30"></textarea><br><br>
+
+<button type="submit">Submit Details</button>
+</form>
+</body>
+</html>
+
