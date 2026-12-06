@@ -1,0 +1,53 @@
+<!-- Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pseudo Demonstration</title>
+<style>
+        /* Pseudo-classes on links and cards */
+        .interactive-card {
+            background-color: #fff;
+            border: 1px solid #ccc;
+            padding: 20px;
+            transition: background-color 0.3s ease;
+        }
+
+        .interactive-card:hover {
+            background-color: #f1c40f;
+            cursor: pointer;
+        }
+
+        /* Pseudo-elements for quotation mark integration */
+        .testimonial-text {
+            position: relative;
+            padding-left: 20px;
+            font-style: italic;
+        }
+
+        .testimonial-text::before {
+            content: "\201C"; /* Left Double Quote character block representation */
+            font-size: 3rem;
+            color: #7f8c8d;
+            position: absolute;
+            left: -10px;
+            top: -15px;
+        }
+
+        /* After pseudo element to add custom suffix badge */
+        .badge-new::after {
+            content: " NEW!";
+            color: red;
+            font-size: 0.8rem;
+            font-weight: bold;
+            vertical-align: super;
+        }
+</style>
+</head>
+<body>
+<div class="interactive-card">
+<h2 class="badge-new">Important Academic Policy</h2>
+<p class="testimonial-text">Students must ensure 75% attendance to qualify for evaluation boards.</p>
+</div>
+</body>
+</html>
